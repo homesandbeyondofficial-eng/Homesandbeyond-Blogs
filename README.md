@@ -29,12 +29,12 @@ This branch is for revised blog copy only. Review and publishing to Shopify rema
 - [x] 14 — The Hidden Details of a Well-Made Duvet Cover: Closures, Ties and Seams
 - [x] 15 — A Big-Kid Bed Transition: Bedding Details That Make the New Setup Feel Familiar
 - [x] 16 — Baby Pillow Safety: Why General Sleep-Surface Guidance Matters More Than Product Claims
-- [ ] 17 — Choosing a Throw Blanket by Weight: Lightweight, Midweight and Chunky Options
-- [ ] 18 — The Linen Closet Edit: Assigning a Basket to Every Household Textile
-- [ ] 19 — A Baby Quilt for the Nursery: Print, Colour and Border Details Worth Noticing
-- [ ] 20 — What Makes a Sheet Set Complete: Fitted Sheets, Flat Sheets and Pillowcases
-- [ ] 21 — The Building-Block Corner: A Storage Setup That Makes Cleanup Part of Play
-- [ ] 22 — A Comforter for Every Layer: Building a Bed That Suits Your Warmth Preference
+- [x] 17 — Choosing a Throw Blanket by Weight: Lightweight, Midweight and Chunky Options
+- [x] 18 — The Linen Closet Edit: Assigning a Basket to Every Household Textile
+- [x] 19 — A Baby Quilt for the Nursery: Print, Colour and Border Details Worth Noticing
+- [x] 20 — What Makes a Sheet Set Complete: Fitted Sheets, Flat Sheets and Pillowcases
+- [x] 21 — The Building-Block Corner: A Storage Setup That Makes Cleanup Part of Play
+- [x] 22 — A Comforter for Every Layer: Building a Bed That Suits Your Warmth Preference
 - [ ] 23 — Changing-Mat Materials Compared: Quilted Cotton, Wipe-Clean and Padded Styles
 - [ ] 24 — The Odd-Number Cushion Rule: When It Works and When to Break It
 - [ ] 25 — Fitted-Sheet Depth and Elastic: Two Details That Affect Cot-Mattress Fit
