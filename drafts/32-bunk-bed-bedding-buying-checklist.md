@@ -39,3 +39,21 @@ Avoid tucking excess fabric around the ladder or into places where it could catc
 Confirm each mattress size, mattress depth, maximum permitted mattress thickness, fitted-sheet pocket depth, comforter dimensions and care instructions. Check the bunk manufacturer's safety guidance before adding any bedding accessories.
 
 The right bedding should fit the mattress, suit the child's needs and leave the bed's safety features fully usable. Measuring first is much easier than trying to make an unsuitable sheet or comforter work after delivery.
+
+## Frequently Asked Questions
+
+### Are bunk-bed mattresses the same size on both levels?
+
+Not always. Measure each mattress separately and check the bunk manufacturer's specified mattress dimensions and maximum thickness.
+
+### Can I use a regular comforter on a bunk bed?
+
+Only if its dimensions and bulk suit the bed without interfering with the ladder, guardrails or safe access. Follow the bed manufacturer's instructions.
+
+### Why is mattress thickness important on a top bunk?
+
+A mattress that is too thick can reduce the effective height of the guardrail. Follow the bunk bed's maximum mattress thickness guidance.
+
+### What sheets should I buy for bunk beds?
+
+Choose fitted sheets that match each mattress length, width and depth. Check pocket depth and care instructions before ordering.
