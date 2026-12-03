@@ -43,3 +43,21 @@ Instead of asking your child to tidy an entire room at the end of the day, make 
 At first, do it together. Show where each category goes and keep expectations realistic. The goal is not a perfect shelf; it is helping children build a habit of choosing, playing and resetting their space.
 
 A toy library grows with your child. As interests change, swap categories, remove broken toys and make space for the things they return to again and again.
+
+## Frequently Asked Questions
+
+### How many toys should be kept in a home toy library?
+
+There is no fixed number. Keep a manageable selection that fits the available shelf or basket space, and rotate other toys when children are ready.
+
+### How can I organise toys so children can choose independently?
+
+Group similar toys, use low accessible shelves and keep each category in a clearly defined container. Display a limited selection.
+
+### Are open baskets good for toy storage?
+
+They can work for larger, age-appropriate toys. Choose stable containers and keep small pieces away from babies and children who may mouth them.
+
+### How often should I rotate toys?
+
+Rotate when your child loses interest or the play area becomes crowded. There is no required schedule.
