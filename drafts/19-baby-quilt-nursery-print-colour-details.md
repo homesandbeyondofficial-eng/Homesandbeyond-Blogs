@@ -37,3 +37,21 @@ For keepsake ideas, see our [baby quilt memory guide](https://homesnbeyond.in/bl
 ## Let the quilt be one thoughtful detail
 
 A nursery quilt can bring personality to a room through its illustration, colour, border and texture. Take a moment to look beyond the product photo and check the details, measurements, fabric and care. Choosing a quilt with a design you genuinely enjoy is a good start, while making sure its intended use fits your child's age and your family's routine keeps the purchase practical too.
+
+## Frequently Asked Questions
+
+### What should I look for when buying a baby quilt?
+
+Check the fabric, dimensions, stitching, border finish, care instructions and intended use. Choose a design that suits your nursery but do not assume it is suitable for infant sleep.
+
+### Which colours work well in a nursery?
+
+Choose colours that complement the room and feel pleasant to you. A quilt can introduce an accent colour or repeat shades already in the space.
+
+### Does quilt stitching affect quality?
+
+Consistent stitching helps hold the layers together and contributes to the finish. Also inspect seams, borders and overall construction.
+
+### Can a baby quilt be used in a cot?
+
+Do not place a loose quilt in an infant's sleep space. Use it only in ways appropriate to the child's age and product guidance.
