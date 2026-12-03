@@ -43,3 +43,21 @@ If you are using a swaddle that restricts the arms, follow recognised guidance a
 Confirm the size, fastenings, fabric condition and care instructions. Stop using a bag that no longer fits correctly or has damaged seams, zips or snaps. Do not modify the product or combine it with accessories that the manufacturer has not approved.
 
 Sleepwear and sleeping bags serve different roles. Choosing them as a coordinated set of layers, while keeping the sleep space clear and following safe-sleep advice, is more useful than simply adding more warmth.
+
+## Frequently Asked Questions
+
+### What is the difference between baby sleepwear and a sleeping bag?
+
+Sleepwear is clothing worn to bed. A sleeping bag or wearable blanket is an additional garment worn over sleepwear to provide warmth without a loose blanket.
+
+### Does a baby sleeping bag replace pyjamas?
+
+Usually it is worn over suitable sleepwear, but the combination depends on room temperature and the manufacturer's guidance. Follow the product's chart.
+
+### Can I use a blanket with a baby sleeping bag?
+
+Do not add loose blankets over an infant in a sleeping bag. Keep the sleep space clear and follow safe-sleep guidance.
+
+### How do I know if my baby is too warm?
+
+Watch for sweating, flushed skin or a chest that feels hot. Adjust clothing layers to the room and seek medical advice if concerned.
