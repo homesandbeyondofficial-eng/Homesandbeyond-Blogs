@@ -49,3 +49,21 @@ The [cotton sheet weave guide](https://homesnbeyond.in/blogs/blogs/cotton-sheet-
 Before placing an order, decide whether you want a fitted sheet only, a fitted sheet with pillowcases, or a full set including a flat sheet. Confirm the mattress size and pillowcase dimensions, then check the package contents.
 
 A complete set is not necessarily the one with the most pieces. It is the set that includes the sheets you actually use, fits your mattress and makes laundry and bed-making easier in your everyday routine.
+
+## Frequently Asked Questions
+
+### What is usually included in a bed sheet set?
+
+A set may include a fitted sheet and pillowcases, with some sets also including a flat sheet. Contents vary, so check the product listing carefully.
+
+### Does every sheet set include a flat sheet?
+
+No. Some sets contain only a fitted sheet and pillowcases. Always check the included-items list before ordering.
+
+### How many pillowcases come in a sheet set?
+
+The quantity varies by size and brand. Check both the number of cases and their dimensions against the pillows you own.
+
+### How do I know if a sheet set will fit my mattress?
+
+Compare the fitted sheet's length, width and pocket depth with the mattress measurements, including any topper or protector that remains in place.
