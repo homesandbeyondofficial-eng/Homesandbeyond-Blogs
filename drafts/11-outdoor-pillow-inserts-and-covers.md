@@ -45,3 +45,21 @@ If you already use baskets to manage household textiles, the [linen closet baske
 ## A set that works is one you can maintain
 
 The best outdoor pillow combination is not necessarily the most elaborate. It is the one that fits the seat, feels comfortable, suits the exposure and is easy to put away when the weather changes. A few carefully chosen cushions and a realistic storage routine can make an outdoor corner feel like an extension of the home without creating another chore.
+
+## Frequently Asked Questions
+
+### Can outdoor pillow inserts get wet?
+
+Only if the product is designed for the exposure, and even then follow its care instructions. Water-resistant covers do not necessarily make inserts waterproof.
+
+### Should outdoor pillow covers be larger than the inserts?
+
+The insert and cover should be compatible. Some styles suit a slightly fuller insert, but forcing an oversized insert can strain seams.
+
+### How do I store outdoor cushions?
+
+Brush off dirt, check for dampness and let them dry fully before storing in a clean, dry place.
+
+### What fabric is best for outdoor pillows?
+
+Choose fabric specifically rated for the conditions where the pillows will be used. Check UV, moisture, cleaning and storage guidance.
