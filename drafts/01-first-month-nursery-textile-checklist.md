@@ -60,3 +60,21 @@ In the first month, focus on having:
 You can always add to the nursery later. A room that feels calm, easy to clean and ready for your daily routine will serve you better than one that is perfectly styled but difficult to manage.
 
 The first month is about finding your rhythm. Let your home and your textile choices settle into the routine with you, one practical change at a time.
+
+## Frequently Asked Questions
+
+### What should I include in a newborn nursery textile checklist?
+
+Start with fitted cot sheets, washable cloths, towels and clothing layers suited to your home. Add items as you learn what you use rather than buying every nursery textile in advance.
+
+### How many cot sheets should I keep ready?
+
+Two or three correctly sized fitted sheets are a practical starting point, so one can be used while another is being washed. Your laundry routine may affect the number.
+
+### Are quilts safe for a newborn to sleep under?
+
+No. Keep quilts, loose blankets, pillows and soft toys out of an infant's sleep space. Use a firm, flat sleep surface with a correctly fitted sheet.
+
+### How should I wash new baby bedding?
+
+Follow the care label, wash items before first use when recommended, and dry textiles fully before storing them.
