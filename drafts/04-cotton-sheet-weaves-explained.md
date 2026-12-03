@@ -48,3 +48,21 @@ If you're buying a complete set for the first time, our [guide to fitted sheets,
 If possible, touch the fabric before buying. “Soft” is not one single sensation: some people prefer crispness, while others want a smooth drape. Percale, sateen and plain weave can all make comfortable cotton bedding when the fabric is well made and suits your preferences.
 
 Start with the feel you like, then confirm the practical details such as size, care and fit. That will help you choose sheets you enjoy using long after the product photo has been forgotten.
+
+## Frequently Asked Questions
+
+### What is the difference between plain weave, percale and sateen?
+
+Plain weave describes an over-under construction. Percale is a type of plain weave, while sateen uses a different structure that creates a smoother surface.
+
+### Are cotton percale sheets crisp?
+
+Percale cotton sheets are commonly described as crisp and matte, though the feel changes with yarn quality, finishing and washing.
+
+### Does thread count determine sheet quality?
+
+Not by itself. Fibre quality, weave, yarn construction, finishing and workmanship matter alongside thread count.
+
+### How should I wash cotton sheets?
+
+Follow the care label, wash with similar colours and avoid excessive heat if the instructions recommend cooler washing. Dry fully before storing.
