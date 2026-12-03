@@ -47,3 +47,21 @@ You can also use a separate basket for clean towels or bedding waiting to be put
 Once a week, empty the baskets, wipe the area if needed and put them back in their designated spots. If one category constantly overflows, adjust the basket size or your wash schedule rather than adding more containers immediately.
 
 A sorting station works best when it is uncomplicated. A few well-placed baskets can turn laundry from a household-wide pile into a routine that everyone can follow.
+
+## Frequently Asked Questions
+
+### How should I sort laundry before washing?
+
+Separate items according to colour, fabric type and care instructions. Keep delicate pieces apart when needed and check labels for special washing requirements.
+
+### Do I need separate baskets for lights and darks?
+
+Separate baskets can make sorting easier. If space is limited, use labelled compartments in one hamper.
+
+### Where should I keep delicates before washing?
+
+Use a small, breathable container or laundry bag in a dry place. Do not leave damp items sitting in a closed basket.
+
+### How often should I empty a laundry sorting station?
+
+Empty it when a category has enough for a suitable load and avoid overfilling baskets.
