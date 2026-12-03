@@ -46,3 +46,21 @@ For a wider nursery preparation checklist, our [first-month nursery textile guid
 For infant sleep, pillows are not needed. Keep the sleep space clear, place baby on their back, and use a firm, flat surface with a fitted sheet. If you are unsure about a particular product or your baby's needs, check with a qualified healthcare professional.
 
 This article is general information, not individual medical advice. Guidance can vary by country and should be checked with your baby's clinician and local public-health recommendations.
+
+## Frequently Asked Questions
+
+### Are pillows safe for babies to sleep on?
+
+No. Pillows should not be placed in an infant's sleep space. Follow safe-sleep guidance: a firm, flat surface with a fitted sheet and no pillows, loose blankets or soft toys.
+
+### Do baby head-shaping pillows prevent flat head syndrome?
+
+Do not rely on a pillow or positioning product for head shape. Ask your paediatrician if you notice a flat spot or have concerns; do not use pillows in the sleep space.
+
+### Can I use a baby pillow during supervised awake time?
+
+Use products only for their stated purpose and under appropriate supervision. A product intended for another activity should never be assumed safe for infant sleep.
+
+### What should I do if my baby has a flat spot?
+
+Discuss it with your baby's healthcare professional. They can assess the cause and advise on appropriate steps, including supervised awake-time activities where suitable.
