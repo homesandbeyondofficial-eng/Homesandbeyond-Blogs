@@ -44,3 +44,21 @@ If your baby seems hot, sweaty, flushed or unusually uncomfortable, review the l
 TOG ratings can help you understand and compare sleeping bags, but they work best alongside the manufacturer's instructions, the room temperature and your baby's clothing. Choose a product that fits properly, keep the sleep environment safe and adjust layers thoughtfully.
 
 When it comes to baby sleep, a clear label is helpful, but safe setup and careful use matter just as much.
+
+## Frequently Asked Questions
+
+### What does TOG mean on a baby sleeping bag?
+
+TOG measures thermal resistance and indicates how warm a textile product is. It helps compare sleeping bag warmth but does not replace the maker's room-temperature and clothing guidance.
+
+### How do I choose a sleeping bag TOG?
+
+Use the manufacturer's specific chart, considering room temperature and recommended clothing layers. Do not assume one TOG works for every home or baby.
+
+### Can I put a blanket over a baby sleeping bag?
+
+Do not add loose blankets or quilts over an infant in a sleeping bag. Keep the sleep space clear and follow safe-sleep guidance.
+
+### How should a baby sleeping bag fit?
+
+Follow the maker's sizing guidance. Neck and arm openings should fit as intended, and the baby should not slip down inside.
