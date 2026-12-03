@@ -39,3 +39,21 @@ For a more relaxed look, you can keep a basket nearby for spare cushions or thro
 Begin with two cushions, then add a third in a different size or texture. Step back and see whether the sofa feels balanced. Try removing one piece as well. Sometimes the arrangement improves when there is more open space.
 
 The odd-number cushion rule is best treated as a styling prompt, not a fixed formula. Let the sofa's size, room layout and everyday comfort decide how many cushions belong there.
+
+## Frequently Asked Questions
+
+### Does the odd-number cushion rule always work?
+
+No. It is a styling suggestion, not a rule. Even-number arrangements can look balanced and formal, while odd groups may feel more relaxed.
+
+### How many cushions are too many for a sofa?
+
+If cushions reduce usable seating or need to be moved every time someone sits down, the arrangement may be too crowded.
+
+### Can I mix cushion shapes and sizes?
+
+Yes. Combining square and lumbar cushions can add interest. Repeat a colour, texture or pattern detail to keep the group connected.
+
+### Should cushions match the sofa?
+
+They do not need to match exactly. Choose colours and textures that complement the sofa and the wider room.
