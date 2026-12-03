@@ -44,3 +44,21 @@ The [linen closet basket edit](https://homesnbeyond.in/blogs/blogs/the-linen-clo
 ## The best throw is the one you reach for
 
 Lightweight, midweight and chunky blankets all have a place. The right choice depends on the room, season, how you use it and how much care it needs. Choose the weight that fits your routine, then let colour and texture make it feel at home.
+
+## Frequently Asked Questions
+
+### What is the difference between lightweight and chunky throws?
+
+Lightweight throws are easier to fold and move, while chunky throws have more texture and bulk. Midweight options sit between them in warmth and handling.
+
+### Which throw blanket is best for a sofa?
+
+Choose a size and weight that suits the sofa and how you use it. A manageable throw is easier to fold over an arm or keep nearby.
+
+### How do I store a chunky throw?
+
+Fold it loosely on a shelf or place it in a basket large enough to hold it without excessive compression. Store it clean and dry.
+
+### Can a throw blanket be used as a bed layer?
+
+It can be an extra layer if its size and warmth suit the sleeper, but consider the room temperature and avoid unnecessary layers.
