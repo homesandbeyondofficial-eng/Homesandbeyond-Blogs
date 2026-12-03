@@ -45,3 +45,21 @@ Use this quick checklist:
 - Are the wash-care instructions practical for your routine?
 
 A duvet cover's design is not only about the visible print. Small construction details can make the everyday task of changing, washing and making the bed more straightforward.
+
+## Frequently Asked Questions
+
+### What are duvet cover corner ties for?
+
+Corner ties attach to loops on a compatible comforter or insert to help reduce shifting inside the cover. Check that tie positions match the insert loops.
+
+### Are zipper duvet covers better than button covers?
+
+Neither is universally better. Zippers can be quick to close, while buttons are familiar and may be replaceable. Consider construction and care.
+
+### How can I tell if a duvet cover is well made?
+
+Look for neat, even seams, secure fastening, finished edges and dimensions that match the insert. Check fabric and care details too.
+
+### Should a duvet cover be the same size as the comforter?
+
+Compare the stated finished dimensions. The cover and insert should be designed to work together to avoid bunching or excess movement.
