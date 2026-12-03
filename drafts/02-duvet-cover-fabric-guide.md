@@ -49,3 +49,21 @@ The [hidden details of a well-made duvet cover](https://homesnbeyond.in/blogs/bl
 Choose percale if you like a crisp, breathable-feeling surface and a matte look. Choose sateen if a smooth, soft drape and a gentle sheen are more your style. If you can, feel both fabrics in person, because the word “soft” can mean something different to each person.
 
 The right duvet cover is the one that makes your bed inviting, fits your insert properly and feels good after repeated washes.
+
+## Frequently Asked Questions
+
+### What is the difference between percale and sateen duvet covers?
+
+Percale is a plain weave that often feels crisp and matte. Sateen uses a weave that creates a smoother surface with a subtle sheen. The exact feel also depends on the cotton and finishing.
+
+### Is percale or sateen cooler to sleep under?
+
+Many people find percale's crisp feel comfortable in warmer conditions, while sateen feels smoother and more drapey. Personal preference and room temperature matter too.
+
+### Does a higher thread count always mean a better duvet cover?
+
+No. Fibre quality, yarn, weave, finishing and construction matter alongside thread count.
+
+### How do I choose the right duvet cover size?
+
+Compare the cover's finished dimensions with the comforter or insert, not just the bed label.
