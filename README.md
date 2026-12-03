@@ -35,16 +35,16 @@ This branch is for revised blog copy only. Review and publishing to Shopify rema
 - [x] 20 — What Makes a Sheet Set Complete: Fitted Sheets, Flat Sheets and Pillowcases
 - [x] 21 — The Building-Block Corner: A Storage Setup That Makes Cleanup Part of Play
 - [x] 22 — A Comforter for Every Layer: Building a Bed That Suits Your Warmth Preference
-- [ ] 23 — Changing-Mat Materials Compared: Quilted Cotton, Wipe-Clean and Padded Styles
-- [ ] 24 — The Odd-Number Cushion Rule: When It Works and When to Break It
-- [ ] 25 — Fitted-Sheet Depth and Elastic: Two Details That Affect Cot-Mattress Fit
-- [ ] 26 — A Nursery That Shares Space with a Home Office: Creating Clear Zones
-- [ ] 27 — A Covered-Porch Refresh: Layering Outdoor Pillows with a Weather-Ready Rug
-- [ ] 28 — Baby Sleepwear and Sleeping Bags: Understanding the Difference Between Layers
-- [ ] 29 — The Family Command Shelf: Baskets for Mail, Chargers and Everyday Bits
-- [ ] 30 — Button, Zipper or Envelope Closure: Comparing Duvet-Cover Fastenings
-- [ ] 31 — A Play Mat in an Open-Plan Home: Defining a Baby-Friendly Zone
-- [ ] 32 — Bunk-Bed Bedding Details to Check Before Buying Sheets and Comforters
-- [ ] 33 — The Armchair Throw: Draping, Folding and Storing It Between Uses
+- [x] 23 — Changing-Mat Materials Compared: Quilted Cotton, Wipe-Clean and Padded Styles
+- [x] 24 — The Odd-Number Cushion Rule: When It Works and When to Break It
+- [x] 25 — Fitted-Sheet Depth and Elastic: Two Details That Affect Cot-Mattress Fit
+- [x] 26 — A Nursery That Shares Space with a Home Office: Creating Clear Zones
+- [x] 27 — A Covered-Porch Refresh: Layering Outdoor Pillows with a Weather-Ready Rug
+- [x] 28 — Baby Sleepwear and Sleeping Bags: Understanding the Difference Between Layers
+- [x] 29 — The Family Command Shelf: Baskets for Mail, Chargers and Everyday Bits
+- [x] 30 — Button, Zipper or Envelope Closure: Comparing Duvet-Cover Fastenings
+- [x] 31 — A Play Mat in an Open-Plan Home: Defining a Baby-Friendly Zone
+- [x] 32 — Bunk-Bed Bedding Details to Check Before Buying Sheets and Comforters
+- [x] 33 — The Armchair Throw: Draping, Folding and Storing It Between Uses
 
 Draft files will be added under `drafts/` with matching numbered names. Links between posts will be added contextually as drafts are completed.
