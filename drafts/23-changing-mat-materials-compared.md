@@ -45,3 +45,21 @@ A mat is easier to use when the basics are close by. Keep nappies, wipes and a s
 ## Choose for your real routine
 
 A quilted cotton mat may suit a nursery where you want a soft textile finish, while a wipe-clean option may be easier for quick clean-ups. A padded style may work well on a suitable firm surface when its fit and instructions are checked. There is no need to choose based on appearance alone. Consider cleaning, storage, fit and supervision, then select the mat that makes everyday changes more manageable.
+
+## Frequently Asked Questions
+
+### Which changing mat material is easiest to clean?
+
+A wipe-clean surface may be convenient for quick cleaning, while quilted cotton styles may need laundering. Check the manufacturer's cleaning instructions for the exact product.
+
+### Are padded changing mats safe?
+
+Use only a mat intended for changing, on a stable suitable surface, and follow its instructions. Never leave a baby unattended on a changing surface.
+
+### Can a changing mat be used as a baby sleep mat?
+
+No. A changing mat is not a substitute for an approved infant sleep surface. Use a firm, flat sleep surface with a fitted sheet.
+
+### What should I check before buying a changing mat?
+
+Compare dimensions, surface material, padding, cleaning method, intended use and manufacturer instructions.
