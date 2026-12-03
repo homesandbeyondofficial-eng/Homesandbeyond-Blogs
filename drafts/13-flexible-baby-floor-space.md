@@ -41,3 +41,21 @@ You may also find it helpful to [create a baby-friendly zone in an open-plan hom
 ## Let the setup grow with your baby
 
 A flexible floor area is not about buying every developmental accessory. It is about having a safe, clear place for supervised movement and adapting it as your baby's abilities change. Begin simply, check the environment regularly, and make room for the next stage when it arrives.
+
+## Frequently Asked Questions
+
+### How long should tummy time last?
+
+There is no single duration for every baby. Begin according to your healthcare professional's advice and build gradually as your baby tolerates it, always awake and supervised.
+
+### Can a baby sleep on a play mat?
+
+A play mat is not an infant sleep surface. For sleep, use a firm, flat approved surface with a fitted sheet and keep soft objects and loose bedding out.
+
+### What should I put in a baby floor play area?
+
+A clean, clear mat and a few age-appropriate toys may be enough. Remove small objects, cords and unstable items, and supervise play.
+
+### How do I make a play area safe when my baby starts crawling?
+
+Recheck the accessible room, secure furniture as appropriate, block stair access and remove choking hazards, cords and items that could fall.
