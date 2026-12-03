@@ -48,3 +48,21 @@ You do not need to keep identical quantities upstairs and downstairs. The main s
 A two-location setup is useful when it makes caregiving feel smoother. It should not become a pair of overflowing stations. Start with a small collection of essentials, use it for a few days, and adjust based on what you actually reach for.
 
 The goal is simple: fewer unnecessary trips, a safe changing routine and a home arrangement that works with your day rather than against it.
+
+## Frequently Asked Questions
+
+### What should I keep in a second baby changing station?
+
+Keep a small supply of nappies, wipes or cloths, a spare outfit and a suitable changing mat. Store creams and small items safely out of reach.
+
+### Do I need two complete changing tables?
+
+No. A compact basket of essentials near a suitable changing surface may be enough for the second location.
+
+### Can I leave a baby alone on a changing mat?
+
+Never leave a baby unattended on a changing surface, including a floor-level or elevated setup. Keep one hand on the baby when using an elevated surface.
+
+### How often should I restock a changing station?
+
+Check it daily or after the busiest part of the day, and replace supplies before they run out.
