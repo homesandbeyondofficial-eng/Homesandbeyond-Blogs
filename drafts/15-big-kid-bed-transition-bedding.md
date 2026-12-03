@@ -33,3 +33,21 @@ Use a basket or shelf for extra bedding, but keep it easy to access and avoid pi
 The first arrangement does not have to be permanent. Notice whether your child is getting tangled in layers, whether the fitted sheet stays secure, or whether the pillow and blanket feel too large for the new bed. Adjust based on actual use.
 
 The most successful bed transition is often a gradual one: the bed is comfortable, the room feels familiar, and the child has a few small ways to take ownership of their new space. Bedding is a helpful part of that, but a calm and consistent bedtime routine matters just as much.
+
+## Frequently Asked Questions
+
+### How do I help a child adjust to a bigger bed?
+
+Keep a few familiar bedtime details, introduce the new bed calmly and maintain a consistent routine. Let the child become familiar with the space gradually.
+
+### What size bedding should I buy for a child's new bed?
+
+Measure the mattress and compare its length, width and depth with the fitted sheet and comforter dimensions. Do not rely on bed names alone.
+
+### Should I use a heavy comforter for a child?
+
+Choose bedding appropriate for the child's age, room temperature and ability to manage the layer. Avoid making the bed difficult to move around in.
+
+### How can my child help make the bed?
+
+Choose manageable layers and a simple arrangement. A fitted sheet and one easy-to-handle top layer can make morning tidying easier.
