@@ -9,6 +9,7 @@ This branch is for revised blog copy only. Review and publishing to Shopify rema
 - SEO/AEO intent answered naturally; no keyword stuffing.
 - Helpful details and examples grounded in real home routines.
 - Contextual internal links woven into paragraphs with varied anchor text.
+- A tailored Frequently Asked Questions section at the end of every draft, with four topic-specific questions and concise answers.
 - Product mentions only when they genuinely help.
 - Avoid AI-sounding filler, over-formulaic headings, emojis, and em dashes.
 
