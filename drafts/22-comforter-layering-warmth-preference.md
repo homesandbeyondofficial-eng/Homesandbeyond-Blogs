@@ -39,3 +39,21 @@ When you switch comforters or blankets, make sure the stored item is clean and c
 ## Choose comfort by your routine
 
 There is no single comforter weight that works for every sleeper or every home. Consider your bedroom's temperature, whether you share the bed, how you wash and store bedding, and whether you prefer a light or fuller feel. A few adaptable layers can help you make the bed comfortable without keeping a pile of unused blankets within reach.
+
+## Frequently Asked Questions
+
+### How do I choose the right comforter warmth?
+
+Consider bedroom temperature, air conditioning, personal warmth preference, filling and construction. Choose a layer that feels comfortable in your actual sleeping environment.
+
+### Is a heavier comforter always warmer?
+
+Not necessarily. Warmth depends on filling type and amount, construction and materials, not weight alone. Check product specifications where available.
+
+### Can I layer a throw over a comforter?
+
+You can keep a throw nearby for optional warmth or lounging, but avoid adding layers that make you too warm. Adjust bedding to your room and comfort.
+
+### How should I store a comforter in the off-season?
+
+Clean it according to its care label and dry it fully. Store it in a clean, dry space with enough room to avoid excessive compression.
