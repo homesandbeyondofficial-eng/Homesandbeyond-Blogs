@@ -37,3 +37,21 @@ If you are using baskets throughout the home, the [family textile and linen bask
 ## Let the space change with your child
 
 The building-block corner should be easy to reset, not perfectly styled. As your child's projects get larger or play changes, move the storage, add a surface or reduce the number of pieces on display. A good setup helps children find what they need, enjoy their play and take part in putting things away without turning cleanup into a daily battle.
+
+## Frequently Asked Questions
+
+### How do I organise building blocks at home?
+
+Keep blocks in a defined play area and use simple categories or containers that children can manage. Avoid creating more sorting steps than your child can maintain.
+
+### Should building blocks be sorted by colour or size?
+
+Either can work, but one broad category may be enough for younger children. Choose the system that makes it easiest to find and put away pieces.
+
+### How can I make cleanup easier for children?
+
+Keep storage close to the play area, use accessible containers and make returning pieces part of the play routine.
+
+### Are small building blocks safe for toddlers?
+
+Check the toy's age guidance and choking warnings. Keep small pieces away from babies and children who may put them in their mouths.
