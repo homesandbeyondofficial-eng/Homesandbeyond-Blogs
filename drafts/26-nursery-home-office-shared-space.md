@@ -37,3 +37,21 @@ Use closed storage for office supplies and baskets for grouped household items. 
 A newborn's needs are different from those of a baby who rolls, reaches and crawls. Recheck furniture placement, cable safety and storage as your child becomes more mobile. A room arrangement that worked at the beginning may need to change.
 
 A shared nursery and home office can work well when the room has clear zones, safe boundaries and a simple daily reset. You do not need a larger room to make the space more manageable; you need a layout that supports the way you use it.
+
+## Frequently Asked Questions
+
+### How can I divide a nursery and home office in one room?
+
+Use furniture placement, storage and clear zones to separate work from baby care. Keep cords and office items away from the cot and maintain a clear sleep space.
+
+### Can a cot be placed near a desk?
+
+Keep the cot away from cords, chargers, unstable furniture and falling objects. Follow cot instructions and safe-sleep guidance when choosing its position.
+
+### How do I keep a shared nursery tidy?
+
+Give work supplies and baby essentials separate storage, keep frequently used items accessible to adults and reset the room at the end of the day.
+
+### Can I use decorative quilts in a shared nursery?
+
+Yes, as decor outside the cot where they cannot fall into the sleep space. Keep loose quilts and soft items out of an infant's sleep area.
