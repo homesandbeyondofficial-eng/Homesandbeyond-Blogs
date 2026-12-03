@@ -37,3 +37,21 @@ If you rotate throws between rooms or seasons, assign them a place in your linen
 ## Make the chair feel lived in
 
 A throw does not have to be styled perfectly. It can be folded neatly in the morning, draped over the arm after reading or placed in a basket when the chair is in use. Choose a size and weight that suit the chair, then use it in the way that feels most natural for your home.
+
+## Frequently Asked Questions
+
+### How should I drape a throw over an armchair?
+
+Fold it lengthwise and place it over one arm or the back, letting the fabric fall naturally without covering the whole seat. Adjust for the chair's size.
+
+### What size throw is best for an armchair?
+
+Choose one large enough to cover your lap comfortably but not so bulky that it overwhelms the chair. Consider the chair's width and intended use.
+
+### Should an armchair throw match the cushions?
+
+It does not need to match exactly. Repeating a colour or texture from nearby cushions or a rug can make the corner feel connected.
+
+### How do I store a throw blanket when not in use?
+
+Fold it loosely on a shelf or place it in a clean, dry basket near the chair. Make sure it is fully dry before storing.
