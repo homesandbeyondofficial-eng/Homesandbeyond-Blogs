@@ -39,3 +39,21 @@ If you want ideas for fitting a play mat into a larger room, the [flexible baby 
 ## Let the zone move with family life
 
 The best location may change as the baby grows or as the household routine changes. Keep the space visible, away from everyday hazards and easy to tidy. A defined play zone can make an open-plan room feel more organised while still allowing the family to use the space comfortably.
+
+## Frequently Asked Questions
+
+### Can I use a play mat in a living room?
+
+Yes, for supervised awake-time play, if the area is clear of hazards and does not block household walkways. A mat does not replace active supervision.
+
+### Where should I place a baby play mat in an open-plan room?
+
+Choose a visible spot away from cooking areas, hot drinks, cords, unstable furniture and busy walkways. Recheck the area as your baby becomes mobile.
+
+### Can a baby nap on a play mat?
+
+A play mat is not an infant sleep surface. Use a firm, flat, approved sleep surface with a fitted sheet and no soft objects.
+
+### How do I keep toys organised around a play mat?
+
+Keep a small selection of age-appropriate toys nearby and rotate them. Store containers safely when not in use and keep small pieces away from babies.
