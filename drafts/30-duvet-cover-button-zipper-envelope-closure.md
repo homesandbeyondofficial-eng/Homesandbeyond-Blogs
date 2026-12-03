@@ -39,3 +39,21 @@ If you are still deciding on fabric, our [duvet cover fabric guide](https://home
 Before washing, follow the manufacturer's instructions. Close fastenings as recommended, avoid overloading the washing machine and check buttons or zips from time to time for signs of wear.
 
 The best duvet-cover fastening is the one that works reliably with your insert and makes bedding changes straightforward. Compare the opening, finish, fit and care rather than choosing by the fastening name alone.
+
+## Frequently Asked Questions
+
+### Which duvet cover closure is easiest to use?
+
+Zippers can be quick to close, buttons are familiar and may be replaceable, and envelope closures have no mechanical fastener. Ease depends on design and preference.
+
+### Do envelope duvet covers keep the insert in place?
+
+A sufficiently deep overlap can help contain the insert, but fit and dimensions matter. A shallow flap or mismatched insert may allow shifting.
+
+### Are zipper duvet covers durable?
+
+Durability depends on zipper quality, stitching and care. Handle the fastening gently and follow the washing instructions.
+
+### Should I choose buttons or a zipper for frequent washing?
+
+Choose a fastening that is easy to open and close and is well finished. Check construction and care instructions rather than assuming one type lasts longer.
