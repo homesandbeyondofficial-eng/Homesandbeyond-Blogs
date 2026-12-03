@@ -42,3 +42,21 @@ Choose baskets that suit the shelf dimensions and leave some open space. A row o
 ## Make it a household habit
 
 A command shelf works when everyone knows what belongs there and takes a moment to return items. Start with two or three categories and add more only if there is a real need. A small, consistent landing spot can save time and keep everyday clutter from spreading across the home.
+
+## Frequently Asked Questions
+
+### What should go on a family command shelf?
+
+Keep useful everyday categories such as mail awaiting action, notepads and safely stored accessories. Secure documents and hazardous items elsewhere.
+
+### Where should I place a command shelf?
+
+Choose a shared spot people naturally pass, such as near the entrance, while keeping doorways and walkways clear.
+
+### How can I organise chargers and cables safely?
+
+Use undamaged compatible equipment, keep cables secured and away from children, and avoid overloaded sockets or covering charging devices with fabric or paper.
+
+### How often should I clear the command shelf?
+
+A brief daily reset can return items to their proper place and stop mail and miscellaneous objects from accumulating.
