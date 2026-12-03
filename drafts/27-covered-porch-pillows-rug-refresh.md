@@ -35,3 +35,21 @@ Keep a basket or storage box nearby for cushions that need to be brought indoors
 ## Make the porch easy to enjoy
 
 The best porch refresh is one you can maintain. Start with a rug that fits the floor, a small number of comfortable pillows and a simple plan for bringing textiles inside when the weather changes. A little layering can make the space inviting without turning it into another area that needs constant attention.
+
+## Frequently Asked Questions
+
+### Can outdoor rugs stay outside in the rain?
+
+Only if the rug is designed for the conditions and the maker's instructions allow it. Outdoor-rated rugs may still need drying or shelter during prolonged wet weather.
+
+### How do I choose a rug size for a covered porch?
+
+Measure the seating area and check door swings and walkways. Choose a rug that visually connects the furniture without creating a trip hazard.
+
+### What pillows are suitable for a covered porch?
+
+Choose covers and inserts intended for the actual sun and moisture exposure. Check cleaning, UV and storage instructions before leaving them outdoors.
+
+### How should I care for porch cushions during monsoon?
+
+Bring cushions inside when advised, remove dirt and let wet items dry fully before storage. Avoid sealing damp textiles in a closed box.
