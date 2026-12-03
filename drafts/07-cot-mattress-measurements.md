@@ -44,3 +44,21 @@ For babies, follow current safe-sleep guidance and use a fitted sheet that is de
 Save the three measurements in your phone or write them on a note in the nursery. They will help when you buy replacement sheets, compare fabrics or order a spare set later.
 
 A little measuring before shopping makes it easier to choose a fitted sheet that stays in place as intended and makes laundry-day changes less frustrating.
+
+## Frequently Asked Questions
+
+### How do I measure a cot mattress for a fitted sheet?
+
+Measure the mattress length, width and depth directly. Include a protector or topper if it will remain under the sheet.
+
+### Are all cot mattress sizes standard?
+
+No. Dimensions can vary by manufacturer and market, so check the mattress measurements rather than relying on a standard-size label.
+
+### Why does a cot fitted sheet come off at the corners?
+
+It may be the wrong length, width or pocket depth, or the elastic may be damaged. Compare the sheet specifications with the mattress.
+
+### Should a cot fitted sheet be loose or tight?
+
+It should fit securely and lie smooth, without loose or bunched fabric.
