@@ -42,3 +42,21 @@ If your family uses the sofa for naps, reading, movie nights or pets, choose cov
 Stand back and look at the whole sofa. The cushions should frame the seating rather than compete with it. Adjust the number and size until the arrangement feels comfortable, balanced and easy to move around.
 
 The best pillow setup is not the one that follows a strict formula. It's the one that looks right in your room and still leaves your sofa ready for real life.
+
+## Frequently Asked Questions
+
+### How many cushions should I put on a sofa?
+
+The right number depends on sofa width, cushion size and how much seating space you want to keep clear. Start with a small group.
+
+### What size cushions work best on a sofa?
+
+Larger square cushions can anchor a deep sofa, while smaller squares or lumbar cushions add variation. Measure the seat and back first.
+
+### Should all sofa cushions match?
+
+No. Repeating a colour, texture or pattern detail can make mixed cushions feel connected.
+
+### How do I make sofa cushions look fuller?
+
+Choose inserts that suit the cover dimensions and fabric. An insert that is too small can look slack, while an oversized one may strain seams.
