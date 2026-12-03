@@ -42,3 +42,21 @@ Keep these details handy:
 - Fabric composition and wash-care instructions
 
 A fitted sheet should not need constant adjustment. A few minutes spent checking the mattress measurements, pocket depth and elastic details can help you choose a sheet that fits as intended.
+
+## Frequently Asked Questions
+
+### What is pocket depth on a fitted cot sheet?
+
+Pocket depth is the amount of mattress side the sheet is designed to cover. It needs to suit the mattress depth, including any protector or topper in use.
+
+### Why does my fitted cot sheet keep coming off?
+
+The sheet may not match the mattress dimensions or depth, or its elastic may be damaged. Check the fit and replace a sheet that will not stay secure.
+
+### Is full-edge elastic better than corner elastic?
+
+The designs work differently, and fit also depends on sheet dimensions and construction. Check the product details and how securely it wraps the mattress.
+
+### Should a cot sheet have loose fabric?
+
+No. A correctly sized fitted sheet should lie smooth and secure on the mattress without loose or bunched fabric.
