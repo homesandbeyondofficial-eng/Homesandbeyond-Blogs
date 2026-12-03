@@ -49,3 +49,21 @@ Avoid packing textiles away while damp. Make sure storage is dry, and check item
 A linen closet organisation system should make putting things away just as easy as taking them out. When laundry is folded, return it to the category rather than creating a new stack on the nearest shelf.
 
 Start with two or three baskets if that is all you need. You can add categories later, but the goal is to make the cupboard feel manageable and help everyone in the house find the right textile without unpacking the entire shelf.
+
+## Frequently Asked Questions
+
+### How should I organise a linen closet?
+
+Group textiles by use, such as everyday sheets, guest bedding, towels, baby items and throws. Store frequently used pieces within easy reach.
+
+### Are baskets useful for storing bed sheets?
+
+Yes. Baskets can keep pillowcases, fitted sheets or smaller textile groups together. Choose sizes that fit the shelf and allow easy access.
+
+### How do I store seasonal bedding?
+
+Wash and dry items fully, then store them in a clean, dry place. Check stored textiles periodically, especially if the cupboard is humid.
+
+### How many spare sheet sets should I keep?
+
+It depends on your laundry routine and household size. Keep enough to change the bed while one set is being washed.
