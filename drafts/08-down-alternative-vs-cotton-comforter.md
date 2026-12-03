@@ -44,3 +44,21 @@ A duvet cover can protect the comforter and make changing the look of your bed e
 Choose based on the feel you enjoy, the warmth you need and the care routine you can manage. Read the material and fill information, compare dimensions and, if possible, feel the comforter in person.
 
 There is no universally better filling. A comforter that suits your room, season and sleeping preference is the one you'll reach for most often.
+
+## Frequently Asked Questions
+
+### Is a down-alternative comforter the same as a cotton-filled comforter?
+
+No. They use different filling materials and may differ in loft, drape, weight and care requirements. Check the product composition.
+
+### Which comforter filling is warmer?
+
+Warmth depends on fill amount, construction, shell fabric and design, not just the filling name. Compare the stated specifications.
+
+### Are cotton-filled comforters easy to wash?
+
+Care varies by construction and size. Follow the care label and check whether the comforter is suitable for your washing machine.
+
+### How do I choose a comforter for a warm climate?
+
+Consider room temperature, air conditioning, personal warmth preference and the comforter's weight.
