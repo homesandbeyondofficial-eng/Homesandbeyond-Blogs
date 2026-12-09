@@ -18,7 +18,7 @@ meta_description: "Understand the differences between baby sleeping bags, swaddl
 
 When temperatures drop, parents often compare sleeping bags, swaddles and wearable blankets to work out what their newborn needs. The names can sound similar, but these products are not interchangeable. They can have different designs, age guidance, fasteners and intended uses.
 
-Before choosing one, look at how the item is meant to be used, how it fits and what the manufacturer says about sleep safety. A product that looks warm and cosy is not automatically suitable for overnight infant sleep. Some items sold as baby sleeping bags are intended for supervised rest or lounging only.
+Before choosing one, look at how the item is meant to be used, how it fits and what the manufacturer says about sleep safety. A product that looks warm and cosy is not automatically suitable for overnight infant sleep. Some items sold as baby sleeping bags are intended for supervised rest or lounging only. You can compare available styles in the [baby sleeping bag collection](https://homesnbeyond.in/collections/sleeping-bag), then check the individual product instructions before deciding.
 
 ## What Should Parents Consider About Newborn Winter Essentials?
 
